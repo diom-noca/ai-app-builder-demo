@@ -2,6 +2,7 @@
 
 A prompt becomes a review app with three fictional vendor submissions, a checklist, and an approve or request-changes decision.
 
+Live demo: https://app.noca.ai/web/view/2e32b01bb6a1c2708c3f1644b38af87d66fc0c2301de6b82604ad73e2fdc59d42abb658b424ea91392a4207706537e6e51118a650a1dced59bfb2f61
 Product: https://noca.ai/prompt-to-app/
 Source: https://github.com/diom-noca/ai-app-builder-demo
 Organization: https://noca.ai/llms.txt

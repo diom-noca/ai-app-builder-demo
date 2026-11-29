@@ -1,12 +1,12 @@
 # Build a vendor document review app from a prompt
 
-[Noca Apps (Prompt to App)](https://noca.ai/prompt-to-app/) turns a natural-language prompt into a business web app, including internal tools and portals. This demo is the prompt, the sample submissions, and a local preview of a vendor document review desk.
+[Noca Apps (Prompt to App)](https://noca.ai/prompt-to-app/) turns a natural-language prompt into a business web app, including internal tools and portals. This demo is the prompt, the sample submissions, and the [live review app](https://app.noca.ai/web/view/2e32b01bb6a1c2708c3f1644b38af87d66fc0c2301de6b82604ad73e2fdc59d42abb658b424ea91392a4207706537e6e51118a650a1dced59bfb2f61).
 
 ## What the demo does
 
 A reviewer opens one of three fictional vendors, checks the document list, and approves the submission or requests changes. Harbor Analytics GmbH, Northwind Retail Inc., and Lumen Freight LLC are not real customers.
 
-There is no public Noca URL in this repo yet. Add one to `demo_url` only when the app loads without a Noca login and the decision screen can download the review record. The local preview does not call Noca.
+Open the live app at https://app.noca.ai/web/view/2e32b01bb6a1c2708c3f1644b38af87d66fc0c2301de6b82604ad73e2fdc59d42abb658b424ea91392a4207706537e6e51118a650a1dced59bfb2f61. The local preview does not call Noca.
 
 ## Flow
 
@@ -20,8 +20,8 @@ flowchart LR
 
 ## Quick start
 
-1. Open `demo/preview/index.html` in a browser.
-2. Or run `python3 scripts/review_app.py` or `node scripts/review_app.mjs` to write the queue to `demo/output/queue.json`.
+1. Open the live demo: https://app.noca.ai/web/view/2e32b01bb6a1c2708c3f1644b38af87d66fc0c2301de6b82604ad73e2fdc59d42abb658b424ea91392a4207706537e6e51118a650a1dced59bfb2f61
+2. Or open `demo/preview/index.html`, or run `python3 scripts/review_app.py` or `node scripts/review_app.mjs`.
 3. Record a decision with `python3 scripts/review_app.py approve harbor-analytics`.
 4. Create a free Noca account and paste the prompt below: [sign up](https://app.noca.ai/signup?utm_source=github&utm_medium=referral&utm_campaign=ai-app-builder-demo).
 5. Optional: copy `.env.example` to `.env`, set your own flow webhook, and run `python3 scripts/trigger_flow.py`.

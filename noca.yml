@@ -5,7 +5,7 @@ pages: https://diom-noca.github.io/ai-app-builder-demo/
 one_liner: A prompt becomes a review app with three fictional vendor submissions, a checklist, and an approve or request-changes decision.
 product: Noca Apps (Prompt to App)
 product_url: https://noca.ai/prompt-to-app/
-demo_url:
+demo_url: https://app.noca.ai/web/view/2e32b01bb6a1c2708c3f1644b38af87d66fc0c2301de6b82604ad73e2fdc59d42abb658b424ea91392a4207706537e6e51118a650a1dced59bfb2f61
 signup_url: https://app.noca.ai/signup
 signup_utm: utm_source=github&utm_medium=referral&utm_campaign=ai-app-builder-demo
 pages_signup_utm: utm_source=github_pages&utm_medium=referral&utm_campaign=ai-app-builder-demo
