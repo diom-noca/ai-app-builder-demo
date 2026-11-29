@@ -1,0 +1,21 @@
+name: demo
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Compare Python and Node queue output
+        run: |
+          python3 scripts/review_app.py
+          cp demo/output/queue.json /tmp/queue.json
+          node scripts/review_app.mjs
+          cmp /tmp/queue.json demo/output/queue.json
+      - name: Rebuild Pages and check links
+        run: |
+          python3 scripts/generate_pages.py
+          python3 scripts/check_content.py

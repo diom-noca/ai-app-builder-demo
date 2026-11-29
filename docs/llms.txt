@@ -1,0 +1,7 @@
+# Build a vendor document review app from a prompt
+
+A prompt becomes a review app with three fictional vendor submissions, a checklist, and an approve or request-changes decision.
+
+Product: https://noca.ai/prompt-to-app/
+Source: https://github.com/diom-noca/ai-app-builder-demo
+Organization: https://noca.ai/llms.txt

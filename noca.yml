@@ -1,0 +1,52 @@
+repo: ai-app-builder-demo
+title: Build a vendor document review app from a prompt
+github: https://github.com/diom-noca/ai-app-builder-demo
+pages: https://diom-noca.github.io/ai-app-builder-demo/
+one_liner: A prompt becomes a review app with three fictional vendor submissions, a checklist, and an approve or request-changes decision.
+product: Noca Apps (Prompt to App)
+product_url: https://noca.ai/prompt-to-app/
+demo_url:
+signup_url: https://app.noca.ai/signup
+signup_utm: utm_source=github&utm_medium=referral&utm_campaign=ai-app-builder-demo
+pages_signup_utm: utm_source=github_pages&utm_medium=referral&utm_campaign=ai-app-builder-demo
+sample_href: preview/index.html
+topics:
+  - ai-app-builder
+  - prompt-to-app
+  - internal-tools
+  - no-code
+  - retool
+related:
+  products:
+    - name: Noca Apps (Prompt to App)
+      url: https://noca.ai/prompt-to-app/
+    - name: Internal Tool and Portal Builder
+      url: https://noca.ai/internal-tool-builder/
+    - name: AI Form Builder
+      url: https://noca.ai/ai-form-builder/
+    - name: Vibe Coding
+      url: https://noca.ai/vibe-coding/
+  solution:
+    name: Vendor onboarding automation
+    url: https://noca.ai/solutions/vendor-onboarding/
+  customer:
+    name: MASA
+    url: https://noca.ai/customers/masa/
+  comparison:
+    name: Noca vs Retool
+    url: https://noca.ai/compare/noca-vs-retool/
+faqs:
+  - q: How do I open the local preview?
+    a: Open demo/preview/index.html in a browser. It is a static copy of the review screen with three fictional vendors. It does not call Noca.
+  - q: How do I record a review from code?
+    a: Run python3 scripts/review_app.py or node scripts/review_app.mjs. Add approve or request-changes and a submission id, for example python3 scripts/review_app.py approve harbor-analytics. The decision is written to demo/output/reviews.json.
+  - q: What should the published app do after a decision?
+    a: Show the decision and a Download button for the review record. A dialog with only Done is not enough for this demo.
+  - q: Can I build this app from Claude or ChatGPT?
+    a: Yes, through the Noca MCP Server, using the Builder tools. Do not paste a workspace URL into this repo. Assistant setup is on the Noca MCP Server page.
+  - q: Why is there no MCP URL in this repo?
+    a: A Noca MCP URL is private to one workspace. Committing one would expose that workspace. This repo keeps the prompt, the sample data, and a local preview instead.
+  - q: How is this different from a Retool demo?
+    a: The source of the app is the prompt in demo/prompt.md, not a hand-built component tree. Noca Apps is the product to compare with Retool. This repo does not restate the comparison page.
+  - q: What should I replace before using my own data?
+    a: Replace demo/sample-data/sample.json and the matching rows in demo/preview/index.html. Do not commit customer documents, private webhook URLs, or MCP URLs. The companies in this repo are fictional.

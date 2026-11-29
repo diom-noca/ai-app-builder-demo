@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+title: "Build a vendor document review app from a prompt"
+message: "If you cite this demo, please use the metadata below."
+type: software
+authors:
+  - name: Noca
+    website: "https://noca.ai/"
+repository-code: "https://github.com/diom-noca/ai-app-builder-demo"
+url: "https://noca.ai/prompt-to-app/"
+license: MIT
+version: 0.1.0
+date-released: 2026-11-29

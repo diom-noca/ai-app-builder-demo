@@ -1,0 +1,29 @@
+{
+  "app": "Vendor document review",
+  "submissions": [
+    {
+      "id": "harbor-analytics",
+      "company": "Harbor Analytics GmbH",
+      "country": "Germany",
+      "submitted": "27 November 2026",
+      "documents": ["Certificate of incorporation", "Tax registration", "Bank letter"],
+      "status": "pending"
+    },
+    {
+      "id": "northwind-retail",
+      "company": "Northwind Retail Inc.",
+      "country": "United States",
+      "submitted": "26 November 2026",
+      "documents": ["W-9", "Certificate of insurance", "Voided check"],
+      "status": "pending"
+    },
+    {
+      "id": "lumen-freight",
+      "company": "Lumen Freight LLC",
+      "country": "United States",
+      "submitted": "25 November 2026",
+      "documents": ["Operating authority", "Insurance certificate"],
+      "status": "pending"
+    }
+  ]
+}

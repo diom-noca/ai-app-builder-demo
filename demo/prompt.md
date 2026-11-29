@@ -1,0 +1,1 @@
+Create a public vendor document review app. Prefill three fictional submissions for Harbor Analytics GmbH, Northwind Retail Inc., and Lumen Freight LLC. A reviewer opens a submission, sees the document checklist, and approves it or requests changes. After the decision, download the review record. No login and no CRM.
