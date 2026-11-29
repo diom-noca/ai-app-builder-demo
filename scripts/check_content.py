@@ -57,9 +57,11 @@ def main() -> None:
     ]
     if answers != [item["a"] for item in data["faqs"]]:
         missing.append("JSON-LD FAQ answers do not match noca.yml word for word")
-    env = (ROOT / ".env.example").read_text()
-    if "NOCA_MCP" in env or "mcp.noca" in env.lower():
-        missing.append(".env.example looks like it contains an MCP URL")
+    env_path = ROOT / ".env.example"
+    if env_path.exists():
+        env = env_path.read_text()
+        if "NOCA_MCP" in env or "mcp.noca" in env.lower():
+            missing.append(".env.example looks like it contains an MCP URL")
     if missing:
         print("\n".join(missing), file=sys.stderr)
         raise SystemExit(1)

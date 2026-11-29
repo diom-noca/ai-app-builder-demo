@@ -30,26 +30,26 @@
       "mainEntity": [
         {
           "@type": "Question",
-          "name": "How do I open the local preview?",
+          "name": "Where do I try the demo?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Open demo/preview/index.html in a browser. It is a static copy of the review screen with three fictional vendors. It does not call Noca."
+            "text": "Open the live app linked in this repo. It is a Noca app published from the prompt. This repository does not reimplement the review desk."
           }
         },
         {
           "@type": "Question",
-          "name": "How do I record a review from code?",
+          "name": "What do I do in the live app?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Run python3 scripts/review_app.py or node scripts/review_app.mjs. Add approve or request-changes and a submission id, for example python3 scripts/review_app.py approve harbor-analytics. The decision is written to demo/output/reviews.json."
+            "text": "Open Harbor Analytics GmbH, Northwind Retail Inc., or Lumen Freight LLC. Check the document list, then approve the submission or request changes and download the review record."
           }
         },
         {
           "@type": "Question",
-          "name": "What should the published app do after a decision?",
+          "name": "What prompt created the app?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Show the decision and a Download button for the review record. A dialog with only Done is not enough for this demo."
+            "text": "The prompt is in demo/prompt.md and in the README. Paste that same text into Noca Apps to rebuild it. Do not commit a workspace MCP URL."
           }
         },
         {
@@ -62,10 +62,10 @@
         },
         {
           "@type": "Question",
-          "name": "Why is there no MCP URL in this repo?",
+          "name": "Why is there no code that calls Noca?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "A Noca MCP URL is private to one workspace. Committing one would expose that workspace. This repo keeps the prompt, the sample data, and a local preview instead."
+            "text": "The published app is the demo. A local script that writes a JSON file would not show Noca Apps, so this repo keeps the prompt and the live URL instead."
           }
         },
         {
@@ -74,14 +74,6 @@
           "acceptedAnswer": {
             "@type": "Answer",
             "text": "The source of the app is the prompt in demo/prompt.md, not a hand-built component tree. Noca Apps is the product to compare with Retool. This repo does not restate the comparison page."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "What should I replace before using my own data?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Replace demo/sample-data/sample.json and the matching rows in demo/preview/index.html. Do not commit customer documents, private webhook URLs, or MCP URLs. The companies in this repo are fictional."
           }
         }
       ]
@@ -139,20 +131,18 @@
 </head>
 <body>
 <main><h1>FAQ</h1>
-<h2>How do I open the local preview?</h2>
-<p>Open demo/preview/index.html in a browser. It is a static copy of the review screen with three fictional vendors. It does not call Noca.</p>
-<h2>How do I record a review from code?</h2>
-<p>Run python3 scripts/review_app.py or node scripts/review_app.mjs. Add approve or request-changes and a submission id, for example python3 scripts/review_app.py approve harbor-analytics. The decision is written to demo/output/reviews.json.</p>
-<h2>What should the published app do after a decision?</h2>
-<p>Show the decision and a Download button for the review record. A dialog with only Done is not enough for this demo.</p>
+<h2>Where do I try the demo?</h2>
+<p>Open the live app linked in this repo. It is a Noca app published from the prompt. This repository does not reimplement the review desk.</p>
+<h2>What do I do in the live app?</h2>
+<p>Open Harbor Analytics GmbH, Northwind Retail Inc., or Lumen Freight LLC. Check the document list, then approve the submission or request changes and download the review record.</p>
+<h2>What prompt created the app?</h2>
+<p>The prompt is in demo/prompt.md and in the README. Paste that same text into Noca Apps to rebuild it. Do not commit a workspace MCP URL.</p>
 <h2>Can I build this app from Claude or ChatGPT?</h2>
 <p>Yes, through the Noca MCP Server, using the Builder tools. Do not paste a workspace URL into this repo. Assistant setup is on the Noca MCP Server page.</p>
-<h2>Why is there no MCP URL in this repo?</h2>
-<p>A Noca MCP URL is private to one workspace. Committing one would expose that workspace. This repo keeps the prompt, the sample data, and a local preview instead.</p>
+<h2>Why is there no code that calls Noca?</h2>
+<p>The published app is the demo. A local script that writes a JSON file would not show Noca Apps, so this repo keeps the prompt and the live URL instead.</p>
 <h2>How is this different from a Retool demo?</h2>
 <p>The source of the app is the prompt in demo/prompt.md, not a hand-built component tree. Noca Apps is the product to compare with Retool. This repo does not restate the comparison page.</p>
-<h2>What should I replace before using my own data?</h2>
-<p>Replace demo/sample-data/sample.json and the matching rows in demo/preview/index.html. Do not commit customer documents, private webhook URLs, or MCP URLs. The companies in this repo are fictional.</p>
 <p><a href="index.html">Back to the demo</a></p></main>
 </body>
 </html>

@@ -1,19 +1,18 @@
 # Build a vendor document review app from a prompt
 
-[Noca Apps (Prompt to App)](https://noca.ai/prompt-to-app/) turns a natural-language prompt into a business web app, including internal tools and portals. This demo is the prompt, the sample submissions, and the [live review app](https://app.noca.ai/web/view/2e32b01bb6a1c2708c3f1644b38af87d66fc0c2301de6b82604ad73e2fdc59d42abb658b424ea91392a4207706537e6e51118a650a1dced59bfb2f61).
+[Noca Apps (Prompt to App)](https://noca.ai/prompt-to-app/) turns a natural-language prompt into a business web app, including internal tools and portals. This demo is that prompt and the [live review app](https://app.noca.ai/web/view/2e32b01bb6a1c2708c3f1644b38af87d66fc0c2301de6b82604ad73e2fdc59d42abb658b424ea91392a4207706537e6e51118a650a1dced59bfb2f61) Noca published from it.
 
 ## What the demo does
 
-A reviewer opens one of three fictional vendors, checks the document list, and approves the submission or requests changes. Harbor Analytics GmbH, Northwind Retail Inc., and Lumen Freight LLC are not real customers.
+Open the live app and review one of three fictional vendors: Harbor Analytics GmbH, Northwind Retail Inc., or Lumen Freight LLC. Check the document list, approve the submission or request changes, then download the review record.
 
-Open the live app at https://app.noca.ai/web/view/2e32b01bb6a1c2708c3f1644b38af87d66fc0c2301de6b82604ad73e2fdc59d42abb658b424ea91392a4207706537e6e51118a650a1dced59bfb2f61. The local preview does not call Noca.
+The companies are not real customers. This repo does not include a second copy of the app.
 
 ## Flow
 
 ```mermaid
 flowchart LR
-  prompt[Prompt] --> app[Review app]
-  data[Three fictional vendors] --> app
+  prompt[Prompt in Noca Apps] --> app[Published review app]
   app --> decision[Approve or request changes]
   decision --> file[Download review record]
 ```
@@ -21,10 +20,8 @@ flowchart LR
 ## Quick start
 
 1. Open the live demo: https://app.noca.ai/web/view/2e32b01bb6a1c2708c3f1644b38af87d66fc0c2301de6b82604ad73e2fdc59d42abb658b424ea91392a4207706537e6e51118a650a1dced59bfb2f61
-2. Or open `demo/preview/index.html`, or run `python3 scripts/review_app.py` or `node scripts/review_app.mjs`.
-3. Record a decision with `python3 scripts/review_app.py approve harbor-analytics`.
-4. Create a free Noca account and paste the prompt below: [sign up](https://app.noca.ai/signup?utm_source=github&utm_medium=referral&utm_campaign=ai-app-builder-demo).
-5. Optional: copy `.env.example` to `.env`, set your own flow webhook, and run `python3 scripts/trigger_flow.py`.
+2. Open a vendor, review the checklist, choose approve or request changes, and download the record.
+3. Create a free Noca account and paste the prompt below to rebuild it: [sign up](https://app.noca.ai/signup?utm_source=github&utm_medium=referral&utm_campaign=ai-app-builder-demo).
 
 ## The exact prompt
 
@@ -34,39 +31,35 @@ Create a public vendor document review app. Prefill three fictional submissions 
 
 ## How it works
 
-The prompt asks Noca Apps for a public review desk, not a CRM integration. Each submission has an id, a company, a country, a submitted date, and a document checklist. The local page in `demo/preview/index.html` is a static stand-in for that screen. The scripts read `demo/sample-data/sample.json` and append a decision to `demo/output/reviews.json`.
+The prompt was pasted into Noca Apps. Noca built the review desk and published the view link above. The queue, the checklist, and the download happen in that app.
 
-In Noca, the same prompt should produce the queue, the checklist, and a decision step that downloads the review record. A success dialog with only Done does not meet this demo. `demo/flow-spec.json` is a spec, not an exported app.
+This repository stores the prompt, the product links, and the FAQ. It does not call Noca and it does not imitate the app with a local script. A screenshot or GIF of the live app can be added later. It should be a capture of this published app, not a mock.
 
 ## FAQ
 
-### How do I open the local preview?
+### Where do I try the demo?
 
-Open demo/preview/index.html in a browser. It is a static copy of the review screen with three fictional vendors. It does not call Noca.
+Open the live app linked in this repo. It is a Noca app published from the prompt. This repository does not reimplement the review desk.
 
-### How do I record a review from code?
+### What do I do in the live app?
 
-Run python3 scripts/review_app.py or node scripts/review_app.mjs. Add approve or request-changes and a submission id, for example python3 scripts/review_app.py approve harbor-analytics. The decision is written to demo/output/reviews.json.
+Open Harbor Analytics GmbH, Northwind Retail Inc., or Lumen Freight LLC. Check the document list, then approve the submission or request changes and download the review record.
 
-### What should the published app do after a decision?
+### What prompt created the app?
 
-Show the decision and a Download button for the review record. A dialog with only Done is not enough for this demo.
+The prompt is in demo/prompt.md and in the README. Paste that same text into Noca Apps to rebuild it. Do not commit a workspace MCP URL.
 
 ### Can I build this app from Claude or ChatGPT?
 
 Yes, through the Noca MCP Server, using the Builder tools. Do not paste a workspace URL into this repo. Assistant setup is on the Noca MCP Server page.
 
-### Why is there no MCP URL in this repo?
+### Why is there no code that calls Noca?
 
-A Noca MCP URL is private to one workspace. Committing one would expose that workspace. This repo keeps the prompt, the sample data, and a local preview instead.
+The published app is the demo. A local script that writes a JSON file would not show Noca Apps, so this repo keeps the prompt and the live URL instead.
 
 ### How is this different from a Retool demo?
 
 The source of the app is the prompt in demo/prompt.md, not a hand-built component tree. Noca Apps is the product to compare with Retool. This repo does not restate the comparison page.
-
-### What should I replace before using my own data?
-
-Replace demo/sample-data/sample.json and the matching rows in demo/preview/index.html. Do not commit customer documents, private webhook URLs, or MCP URLs. The companies in this repo are fictional.
 
 ## Related Noca products
 
