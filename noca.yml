@@ -9,7 +9,7 @@ demo_url: https://app.noca.ai/web/view/2e32b01bb6a1c2708c3f1644b38af87d66fc0c230
 signup_url: https://app.noca.ai/signup
 signup_utm: utm_source=github&utm_medium=referral&utm_campaign=ai-app-builder-demo
 pages_signup_utm: utm_source=github_pages&utm_medium=referral&utm_campaign=ai-app-builder-demo
-sample_href: preview/index.html
+sample_href:
 topics:
   - ai-app-builder
   - prompt-to-app
